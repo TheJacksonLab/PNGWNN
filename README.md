@@ -11,7 +11,7 @@ Urbana, Illinois 61801, United States. Nicholas E. Jackson is also affiliated
 with the Beckman Institute for Advanced Science and Technology.
 Correspondence: jacksonn@illinois.edu.
 
-Manuscript DOI: [10.1021/acs.jctc.6c01856](https://doi.org/10.1021/acs.jctc.6c01856).
+**DOI:** [10.1021/acs.jctc.6c01856](https://doi.org/10.1021/acs.jctc.6c01856).
 
 ## Contents
 
